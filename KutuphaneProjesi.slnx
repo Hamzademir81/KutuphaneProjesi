@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="KutuphaneProjesi/KutuphaneProjesi.csproj" Id="76fc5ce3-bd2b-4202-91fc-b841fb7c7f2f">
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+</Solution>
